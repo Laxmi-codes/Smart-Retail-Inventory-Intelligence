@@ -1,0 +1,4 @@
+store_nbr,family,average_daily_sales,daily_sales_std,total_sales,observed_days,safety_stock,lead_time_demand,reorder_point,current_stock,replenishment_status,stock_status,stock_shortage
+44,BEVERAGES,9973.61,3000.21,279261.0,28,13097.38,69815.25,82912.63,60000.0,Pending Stock Entry,Warning,22912.630000000005
+45,GROCERY I,11195.82,2312.89,313483.0,28,10096.88,78370.75,88467.63,30000.0,Pending Stock Entry,Critical,58467.630000000005
+47,GROCERY I,10403.43,2025.73,291296.0,28,8843.32,72824.0,81667.32,100000.0,Pending Stock Entry,Healthy,0.0
