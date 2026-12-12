@@ -128,3 +128,13 @@ The project generates analytical reports in CSV and PNG formats, including:
 **Status:** Portfolio project in progress.
 
 This project was developed step by step to demonstrate practical Data Analyst skills using real-world retail data.
+
+## 11. Dashboard Previews
+
+### Sales & Revenue Dashboard
+
+![Sales Analytics Dashboard](dashboards/Sales_Analytics_Dashboard.png)
+
+### Inventory Intelligence Dashboard
+
+![Inventory Intelligence Dashboard](dashboards/Inventory_Intelligence_Dashboard.png)
